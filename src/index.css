@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-orange-graddev: #ff6a00;
+  --color-orange-gradto: #ee0979;
+}
+
+/* Custom RTL utilities, scroll behavior, and dark-theme scrollbars */
+html {
+  scroll-behavior: smooth;
+  direction: rtl;
+}
+
+body {
+  background-color: #050505;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom styled scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF6321;
+}
+
+/* Highlight style */
+::selection {
+  background-color: #F27D26;
+  color: #ffffff;
+}
+
+.glow-orange {
+  box-shadow: 0 0 40px -10px rgba(242, 125, 38, 0.35);
+}
+
+.glow-soft {
+  box-shadow: 0 0 60px -20px rgba(255, 99, 33, 0.2);
+}
+
